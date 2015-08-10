@@ -8,7 +8,7 @@ Dịch vụ chuyên [sửa máy tính tận nơi](http://toanthinh.net/dich-vu-s
 - [Nạp mực máy in](http://toanthinh.net/nap-muc-may-in-tan-noi) tận nơi
 - Thay thế thiết bị máy tính & máy in tận nơi HCM giá rẻ
 
-Hãy gọi ngay cho Toàn Thịnh Net ! Với dịch vụ [sửa máy tính tại nhà](http://toanthinh.net/dich-vu-sua-may-tinh-tan-noi) nhân viên PCTech sẽ có mặt trong vòng 2h .Đến với chúng tôi quý vị hoàn toàn yên tâm về chất lượng dịch vụ ,giá cả hợp lý.Chúng tôi xin đảm bảo chất lượng bằng những cam kết cụ thể !
+Hãy gọi ngay cho Toàn Thịnh Net ! Với dịch vụ [sửa máy tính tại nhà](http://toanthinh.net/dich-vu-sua-may-tinh-tan-noi) nhân viên sẽ có mặt trong vòng 2h .Đến với chúng tôi quý vị hoàn toàn yên tâm về chất lượng dịch vụ ,giá cả hợp lý.Chúng tôi xin đảm bảo chất lượng bằng những cam kết cụ thể !
 
 “CHUYÊN NGHIỆP- NHANH CHÓNG – HIỆU QUẢ”
 
