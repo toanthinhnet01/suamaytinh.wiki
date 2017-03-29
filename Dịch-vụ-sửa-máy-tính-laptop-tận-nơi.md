@@ -13,7 +13,7 @@ Dịch vụ [cài win tận nơi](http://toanthinh.net/dich-vu-cai-win-tan-noi) 
 - Cài đặt đầy đủ các ứng dụng văn phòng, lướt web, giải trí.
 - Cài đặt chương trình chống virus miễn phí giúp bảo vệ máy tính 24/24.
 
-Hãy gọi ngay cho Toàn Thịnh Net ! Với dịch vụ [sửa máy tính tại nhà](http://toanthinh.net/dich-vu-sua-may-tinh-tan-noi) nhân viên sẽ có mặt trong vòng 2h .Đến với chúng tôi quý vị hoàn toàn yên tâm về chất lượng dịch vụ ,giá cả hợp lý.Chúng tôi xin đảm bảo chất lượng bằng những cam kết cụ thể !
+Hãy gọi ngay cho Toàn Thịnh Net ! Với dịch vụ [sửa máy tính tại nhà](http://toanthinh.net/dich-vu-sua-may-tinh-tan-noi) nhân viên sẽ có mặt trong vòng 30p .Đến với chúng tôi quý vị hoàn toàn yên tâm về chất lượng dịch vụ ,giá cả hợp lý.Chúng tôi xin đảm bảo chất lượng bằng những cam kết cụ thể !
 
 “CHUYÊN NGHIỆP- NHANH CHÓNG – HIỆU QUẢ”
 
